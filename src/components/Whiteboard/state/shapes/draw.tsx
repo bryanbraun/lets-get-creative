@@ -1,11 +1,6 @@
 import * as React from 'react';
-import {
-  TLBounds,
-  Utils,
-  TLTransformInfo,
-  TLShapeUtil,
-  SVGContainer,
-} from '@tldraw/core';
+import { Utils, TLShapeUtil, SVGContainer } from '@tldraw/core';
+import type { TLBounds, TLTransformInfo } from '@tldraw/core';
 import {
   intersectBoundsBounds,
   intersectBoundsPolyline,

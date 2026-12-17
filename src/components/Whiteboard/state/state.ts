@@ -1,11 +1,11 @@
 import * as React from 'react';
 import type { Doc, DrawShape, DrawStyles, State } from '../types';
-import {
+import { Utils } from '@tldraw/core';
+import type {
   TLPinchEventHandler,
   TLPointerEventHandler,
   TLShapeUtilsMap,
   TLWheelEventHandler,
-  Utils,
 } from '@tldraw/core';
 import { Vec } from '@tldraw/vec';
 import { StateManager } from '../state-manager';

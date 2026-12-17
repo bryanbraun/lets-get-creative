@@ -1,9 +1,6 @@
 import * as Label from '@radix-ui/react-label';
-import {
-  Root,
-  Indicator,
-  CheckboxProps as CheckboxOwnProps,
-} from '@radix-ui/react-checkbox';
+import { Root, Indicator } from '@radix-ui/react-checkbox';
+import type { CheckboxProps as CheckboxOwnProps } from '@radix-ui/react-checkbox';
 import styles from './Checkbox.module.css';
 
 interface CheckboxProps extends CheckboxOwnProps {

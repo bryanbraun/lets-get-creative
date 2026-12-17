@@ -1,4 +1,5 @@
-import { useStore, StoreApi, createStore as createVanilla } from 'zustand';
+import { useStore, createStore as createVanilla } from 'zustand';
+import type { StoreApi } from 'zustand';
 import { deepCopy } from './copy';
 import { merge } from './merge';
 import type { Patch, Command } from './types';

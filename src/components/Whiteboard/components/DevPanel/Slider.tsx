@@ -1,12 +1,7 @@
 import * as React from 'react';
 import * as Label from '@radix-ui/react-label';
-import {
-  Root,
-  Track,
-  Range,
-  Thumb,
-  SliderProps as SliderOwnProps,
-} from '@radix-ui/react-slider';
+import { Root, Track, Range, Thumb } from '@radix-ui/react-slider';
+import type { SliderProps as SliderOwnProps } from '@radix-ui/react-slider';
 import styles from './Slider.module.css';
 
 interface SliderProps extends SliderOwnProps {
