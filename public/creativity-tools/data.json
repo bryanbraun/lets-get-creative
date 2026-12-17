@@ -105,20 +105,6 @@
     "dateAdded": "2023-08-12"
   },
   {
-    "name": "Sandspiel",
-    "description": "A falling sand game where you create scenes with elements like sand, water, plant and fire.",
-    "link": "https://sandspiel.club/",
-    "image": "sandspiel.png",
-    "dateAdded": "2023-08-12"
-  },
-  {
-    "name": "Sandspiel Studio",
-    "description": "A visual programming tool for creating advanced Sandspiel scenes with custom elements.",
-    "link": "https://studio.sandspiel.club/",
-    "image": "sandspiel-studio.png",
-    "dateAdded": "2023-08-12"
-  },
-  {
     "name": "Chrome Canvas",
     "description": "A drawing canvas with brushes, markers, and ink.",
     "link": "https://canvas.apps.chrome/",
@@ -196,13 +182,6 @@
     "dateAdded": "2023-10-13"
   },
   {
-    "name" : "PCEImage Editor",
-    "description": "Pixel-Character Encoded Image Editor",
-    "link" : "https://memalign.github.io/m/pceimage/index.html",
-    "image" : "PCEImage-Editor.png",
-    "dateAdded": "2023-10-17"
-  },
-  {
     "name" : "NoiseCraft",
     "description": "A node-based modular sound synthesizer.",
     "link" : "https://noisecraft.app/",
@@ -261,7 +240,7 @@
   {
     "name": "Sandboxels",
     "description": "A falling-sand simulator with over 500 elements to play with.",
-    "link": "https://sandboxels.r74n.com/",
+    "link": "https://neal.fun/sandboxels/",
     "image": "sandboxels.png",
     "dateAdded": "2024-02-19"
   },
@@ -275,7 +254,7 @@
   {
     "name": "Minimator",
     "description": "A minimalist drawing app for line art using lines and quarter circles.",
-    "link": "https://minimator.app/",
+    "link": "https://minimator.maxwellito.com/",
     "image": "minimator.png",
     "dateAdded": "2024-05-04"
   },
@@ -362,5 +341,40 @@
     "link": "https://ludotune.com/",
     "image": "ludotune.png",
     "dateAdded": "2025-03-12"
+  },
+  {
+    "name": "PokeCard Maker",
+    "description": "Make your own Pokémon-style playing cards.",
+    "link": "https://pokecardmaker.net/create",
+    "image": "pokecard-maker.jpg",
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "name": "JSPaint",
+    "description": "A web-based remake of MS Paint.",
+    "link": "https://jspaint.app/",
+    "image": "jspaint.png",
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "name": "Franzelio",
+    "description": "Draw lines, make music, share your instrument",
+    "link": "https://franzelio.franzai.com/",
+    "image": "franzelio.png",
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "name": "Neonflames",
+    "description": "Draw your own nebula right in the browser",
+    "link": "https://29a.ch/sandbox/2011/neonflames/",
+    "image": "neonflames.jpg",
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "name": "ASCII Automata",
+    "description": "Generate intricate patterns with ASCII characters.",
+    "link": "https://hlnet.neocities.org/ascii-automata/",
+    "image": "ascii-automata.png",
+    "dateAdded": "2026-12-17"
   }
 ]

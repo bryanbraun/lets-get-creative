@@ -12,7 +12,7 @@ In order for a tool to be added to this collection, it must meet the following c
 
 * Online: accessible at a URL and usable in your web-browser (Chromebook-friendly!)
   * ❌ [The Powder Toy](https://powdertoy.co.uk/), [Algodoo](http://www.algodoo.com/)
-  * ✅ [Sandspiel](https://sandspiel.club/), [The Blob Toy](https://oimo.io/works/blob/)
+  * ✅ [Sandboxels](https://neal.fun/sandboxels/), [The Blob Toy](https://oimo.io/works/blob/)
 * Low friction: free to use and doesn't require an account (at least for basic functionality)
   * ❌ [Scratch](https://scratch.mit.edu/), [TinkerCad](https://www.tinkercad.com/)
   * ✅ [MakeCode Arcade](https://arcade.makecode.com/), [Blockbench](https://web.blockbench.net/)
@@ -25,8 +25,8 @@ In order for a tool to be added to this collection, it must meet the following c
 
 Also consider these guidelines:
 
-* Tools should be focused on user-creation, not consumption or interactive learning
-  * ❌ [slither.io](https://slither.io/), [NandGame](https://nandgame.com/)
+* Tools should be *focused* on user-creation, not interactive learning, or consumption (daily games, etc)
+  * ❌ [putt.day](https://putt.day/), [NandGame](https://nandgame.com/)
   * ✅ [Line Rider](https://www.linerider.com/)
 * Tools should allow "demo-worthy" creative expression (avoid adding design utilities or work tools)
   * ❌ [Gradient Maker](https://coolors.co/gradient-maker), [Regex 101](https://regex101.com/)
