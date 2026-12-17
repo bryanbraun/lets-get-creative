@@ -1,7 +1,10 @@
 {
   "name": "lets-get-creative",
   "type": "module",
-  "version": "0.0.1",
+  "version": "0.0.2",
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
