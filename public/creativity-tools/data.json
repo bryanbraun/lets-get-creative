@@ -376,5 +376,12 @@
     "link": "https://hlnet.neocities.org/ascii-automata/",
     "image": "ascii-automata.png",
     "dateAdded": "2026-12-17"
+  },
+  {
+    "name": "Claymation",
+    "description": "Draw something and it comes alive in clay.",
+    "link": "https://fournarin.github.io/claymation/",
+    "image": "claymation.png",
+    "dateAdded": "2026-12-28"
   }
 ]
